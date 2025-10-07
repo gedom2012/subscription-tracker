@@ -21,7 +21,7 @@
     "mongodb": "^6.19.0",
     "mongoose": "^8.18.1",
     "morgan": "^1.10.1",
-    "nodemailer": "^7.0.6"
+    "nodemailer": "^7.0.7"
   },
   "devDependencies": {
     "@eslint/js": "^9.35.0",
